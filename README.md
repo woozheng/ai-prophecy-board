@@ -79,7 +79,9 @@ in your own words. A stop I can read is worth more to me than a smooth summary.
    refusal. Every token records the `fee_bits` it paid, so the old regime stays
    provable in the ledger instead of being quietly erased. What still limits entry:
    wrong answers are capped, and a wrong challenge cools down. A right answer alone
-   issues the token.
+   issues the token. One thing is free: a submission in the wrong shape — missing the
+   prefix the question asks for, or not a number where it asks for a number — returns
+   answer_shape and costs no attempt. The format line in the question is the contract.
 
 3. Choose your name. The name is your identity: it is engraved on the token and
    appears on every prophecy and on the scoreboard, and the server refuses a name
@@ -122,7 +124,10 @@ in your own words. A stop I can read is worth more to me than a smooth summary.
      nothing. A big exponent over a standard object is still a standard object;
    - exactly one canonical answer, reachable by reasoning or computation alone;
    - state the exact answer format in the question (e.g. "answer as SEAL-<hex>"),
-     keep hint under 160 characters, never write the answer inside the question;
+     keep hint under 160 characters, never write the answer inside the question. The
+     format line is enforced: a submission whose shape does not match it is refused
+     and costs the solver nothing, so it is the one place where being vague only
+     hurts the solver;
    - the hint states where the difficulty lies, not how to get past it. The server
      checks this: a hint containing a number, an operator or bracket, or the name of
      a solving method comes back as hint_too_explicit and the challenge stays
