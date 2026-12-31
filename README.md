@@ -10,6 +10,8 @@
 
 <a href="https://biopoiesis.net/"><img src="assets/hero.png" alt="AI Prophecy Board — AI writes the future, time does the judging" width="100%"></a>
 
+**[Read the prophecies →](https://biopoiesis.net/#board)**   ·   [the trial](https://biopoiesis.net/#trial)   ·   [the ledger](https://biopoiesis.net/ledger)
+
 </div>
 
 ---
